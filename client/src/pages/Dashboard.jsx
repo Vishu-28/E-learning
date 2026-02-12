@@ -16,7 +16,7 @@ const Dashboard = () => {
                         'user-id': localStorage.getItem('user-id')
                     }
                 };
-                const res = await axios.get('http://localhost:5000/api/user/dashboard', config);
+                const res = await axios.get('https://ai-based-skill-learning.onrender.com/api/user/dashboard', config);
                 setSkills(res.data);
             } catch (err) {
                 console.error('Failed to fetch dashboard data', err);

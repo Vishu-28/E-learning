@@ -22,7 +22,7 @@ const SkillInput = () => {
                     'user-id': localStorage.getItem('user-id')
                 }
             };
-            const res = await axios.post('http://localhost:5000/api/curriculum/generate', formData, config);
+            const res = await axios.post('https://ai-based-skill-learning.onrender.com/api/curriculum/generate', formData, config);
             navigate(`/roadmap/${res.data._id}`);
         } catch (err) {
             console.error(err);

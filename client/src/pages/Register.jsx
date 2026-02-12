@@ -10,7 +10,7 @@ const Register = () => {
     const onSubmit = async (e) => {
         e.preventDefault();
         try {
-            const res = await axios.post('http://localhost:5000/api/auth/register', formData);
+            const res = await axios.post('https://ai-based-skill-learning.onrender.com/api/auth/register', formData);
             localStorage.setItem('token', res.data.token);
             localStorage.setItem('user-id', res.data.user.id);
             navigate('/setup');

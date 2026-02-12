@@ -18,8 +18,8 @@ const Roadmap = () => {
                         'user-id': localStorage.getItem('user-id')
                     }
                 };
-                const res = await axios.get('http://localhost:5000/api/user/dashboard', config);
-                const current = res.data.find(r => r._id === skillId);
+                const res = await axios.get(`https://ai-based-skill-learning.onrender.com/api/curriculum/roadmap/${skillId}`, config);
+                const current = res.data; // The API now returns the specific roadmap directly
                 setRoadmap(current);
             } catch (err) {
                 console.error(err);

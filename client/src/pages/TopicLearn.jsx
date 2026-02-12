@@ -23,7 +23,7 @@ const TopicLearn = () => {
                         'user-id': localStorage.getItem('user-id')
                     }
                 };
-                const res = await axios.get(`http://localhost:5000/api/curriculum/topic/${skillId}/${topicId}`, config);
+                const res = await axios.get(`https://ai-based-skill-learning.onrender.com/api/curriculum/topic/${skillId}/${topicId}`, config);
                 setData(res.data);
             } catch (err) {
                 console.error(err);
@@ -59,7 +59,7 @@ const TopicLearn = () => {
                     'user-id': localStorage.getItem('user-id')
                 }
             };
-            await axios.post('http://localhost:5000/api/user/quiz-submit', {
+            await axios.post('https://ai-based-skill-learning.onrender.com/api/user/quiz-submit', {
                 skillId,
                 topicId,
                 score: correct
